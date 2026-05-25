@@ -1,0 +1,67 @@
+<html>
+<head>
+    <meta charset='utf-8'>
+    <title>Exercise 49 </title>
+</head>
+<body style="background-color: white;">
+    <div style="width: 700px; border: 2px solid blue; background-color: #e0ffff; padding: 20px; margin: auto;">
+        <h1 style="color: red;">Online Classifieds Search Form</h1>
+        <hr>
+        <form id="searchForm">
+            <p><b>1) Search for a classified in the following sections:</b></p>
+            <table width="80%" border="0" style="margin-left: 20px;">
+                <tr>
+                    <td><input type="radio" name="sec"> Employment</td>
+                    <td><input type="radio" name="sec"> Personal</td>
+                </tr>
+                <tr>
+                    <td><input type="radio" name="sec" checked> For Sale</td>
+                    <td><input type="radio" name="sec"> Miscellanecus</td>
+                </tr>
+                <tr>
+                    <td><input type="radio" name="sec"> Housing</td>
+                    <td><input type="radio" name="sec"> All of the above</td>
+                </tr>
+            </table>
+            <p><b>2) Search the following publications:</b></p>
+            <table width="100%" border="0" style="margin-left: 20px;">
+                <tr>
+                    <td><input type="checkbox" checked> Midwest times</td>
+                    <td><input type="checkbox"> Modern News</td>
+                    <td><input type="checkbox"> Employment Today</td>
+                </tr>
+                <tr>
+                    <td><input type="checkbox" checked> Great Lakes Classifieds</td>
+                    <td><input type="checkbox"> Middleton Daily</td>
+                    <td><input type="checkbox"> Cashtown Daily News</td>
+                </tr>
+            </table>
+            <p><b>3) From to</b> <input type="text" value="mm/dd/yy" size="10"> 
+               <b>to</b> <input type="text" value="mm/dd/yy" size="10">
+            </p>
+            <p><b>4) Enter a few keywords to describe the classified.</b></p>
+            <input type="text" style="width: 100%;">
+            <br><br>
+            <p><b>5) Click one of the options below:</b></p>
+                <table border="0" style="margin-left: 20px;">
+            <tr>
+                <td align="center">
+                    <input type="image" src="images/Search.gif" width="40" onclick="alert('Search simulation'); return false;">
+                </td>
+                <td width="40"></td> 
+                <td align="center">
+                    <a href="https://lms.uel.edu.vn" target="_blank" style="text-decoration: none;">
+                    <img src="images/Help.gif" width="40" border="0"><br>
+                    </a>
+                </td>
+                <td width="40"></td> 
+                <td align="center">
+                    <input type="image" src="images/Cancel.gif" width="40" onclick="this.form.reset(); return false;">
+                </td>
+            </tr>
+            </table>
+        </form>
+    </div>
+
+</body>
+</html>
